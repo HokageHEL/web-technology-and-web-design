@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" role="img" aria-labelledby="title desc">
+  <title id="title">Nikola Tesla</title>
+  <desc id="desc">Stylized local poster portrait used as a fallback image in the project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16213e"/>
+      <stop offset="100%" stop-color="#0f3460"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5a623"/>
+      <stop offset="100%" stop-color="#e94560"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="640" fill="url(#bg)"/>
+  <circle cx="240" cy="220" r="112" fill="#f0d8c2"/>
+  <path d="M164 188c18-76 137-109 182-22 13 24 17 47 17 76-17-23-36-33-61-41-43-14-94 2-138-13z" fill="#d9dce7"/>
+  <path d="M177 307c27 22 100 27 127 1-6 44-31 74-64 74-34 0-56-31-63-75z" fill="#eac7ad"/>
+  <ellipse cx="198" cy="223" rx="14" ry="10" fill="#1a1a2e"/>
+  <ellipse cx="281" cy="223" rx="14" ry="10" fill="#1a1a2e"/>
+  <path d="M204 284c22 12 49 12 71 0" fill="none" stroke="#8b5e4b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M143 416c24-40 66-63 97-63s75 20 97 63v88H143z" fill="#2b3559"/>
+  <path d="M93 622l34-126h227l34 126z" fill="#111827"/>
+  <path d="M240 30l24 59 64 5-49 41 16 62-55-34-55 34 16-62-49-41 64-5z" fill="url(#accent)" opacity="0.9"/>
+  <rect x="37" y="37" width="406" height="566" rx="20" fill="none" stroke="#f5a623" stroke-width="6" opacity="0.7"/>
+  <text x="240" y="535" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="44">Nikola Tesla</text>
+  <text x="240" y="575" text-anchor="middle" fill="#f5a623" font-family="Trebuchet MS, sans-serif" font-size="20" letter-spacing="4">LOCAL IMAGE</text>
+</svg>

@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Контакти та форми сайту Ніколи Тесли — реєстрація, вхід, зворотний зв'язок."
+    />
+    <meta
+      name="keywords"
+      content="контакти, форма реєстрації, форма входу, зворотний зв'язок"
+    />
+    <meta name="author" content="Студент" />
+    <title>Контакти — Нікола Тесла</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <!-- ===== ШАПКА ===== -->
+    <header id="top">
+      <h1>Нікола Тесла</h1>
+      <nav aria-label="Головна навігація">
+        <ul>
+          <li><a href="index.html#plot">Сюжет</a></li>
+          <li><a href="index.html#crew">Знімальна&nbsp;група</a></li>
+          <li><a href="index.html#photos">Фото</a></li>
+          <li><a href="index.html#awards">Нагороди</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Кнопка «вгору» — position: fixed, завжди видима на екрані -->
+    <a href="#top" class="btn-scroll-top" aria-label="Повернутись вгору">↑</a>
+
+    <main>
+      <!-- ═══════════════════════════════════
+       ВЕРХНЯ СЕКЦІЯ — FLOAT + ПОЗИЦІОНУВАННЯ
+       ═══════════════════════════════════ -->
+      <section class="top-info clearfix">
+        <!-- img обтікає текст зліва (float: left) -->
+        <img
+          class="float-left-img"
+          src="images/tesla.svg"
+          alt="Портрет Ніколи Тесли, ~1890"
+          loading="lazy"
+          decoding="async"
+        />
+
+        <p>
+          <strong>Нікола Тесла</strong> — геній, що змінив світ назавжди.
+          Загальна інформація про тему. Загальна інформація про тему. Загальна
+          інформація про тему. Загальна інформація про тему. Загальна інформація
+          про тему.
+        </p>
+        <p>
+          Загальна інформація про тему. Загальна інформація про тему. Загальна
+          інформація про тему. Загальна інформація про тему. Загальна інформація
+          про тему. Загальна інформація про тему.
+        </p>
+
+        <!-- img обтікає текст справа (float: right) -->
+        <img
+          class="float-right-img"
+          src="images/tesla.svg"
+          alt="Тесла, 1896"
+          loading="lazy"
+          decoding="async"
+        />
+
+        <p>
+          Загальна інформація про тему. Загальна інформація про тему. Загальна
+          інформація про тему. Загальна інформація про тему. Загальна інформація
+          про тему.
+        </p>
+
+        <!-- img що НЕ обтікає текст (для 3-х img — використати float) -->
+        <img
+          class="no-float-img"
+          src="images/tesla.svg"
+          alt="Для 3-х img використати float — img без обтікання"
+          loading="lazy"
+          decoding="async"
+        />
+
+        <!-- Маленькі однакові картинки з накладанням -->
+        <div
+          class="repeating-wrap"
+          aria-label="Приклад накладання маленьких зображень"
+        >
+          <img
+            class="rep-img"
+            src="images/tesla.svg"
+            alt="Маленьке зображення Ніколи Тесли"
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="rep-img"
+            src="images/tesla.svg"
+            alt="Маленьке зображення Ніколи Тесли"
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="rep-img"
+            src="images/tesla.svg"
+            alt="Маленьке зображення Ніколи Тесли"
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="rep-img"
+            src="images/tesla.svg"
+            alt="Маленьке зображення Ніколи Тесли"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════
+       ТАБ-РЯДОК НАД ФОРМАМИ
+       ═══════════════════════════════════ -->
+      <div class="forms-tabs">
+        <a href="#reg-form">Форма реєстрації</a>
+        <a href="#login-form">Форма входу</a>
+        <a href="#feedback-form">Форма зворотного зв'язку</a>
+      </div>
+
+      <!-- ═══════════════════════════════════
+       ТРИ ФОРМИ + STICKY-МЕНЮ
+       ═══════════════════════════════════ -->
+      <div class="forms-outer" id="forms-sticky">
+        <div class="forms-row">
+          <!-- ══ ФОРМА РЕЄСТРАЦІЇ ══ -->
+          <div class="form-col" id="reg-form">
+            <form
+              action="/register"
+              method="POST"
+              enctype="multipart/form-data"
+              id="registerForm"
+            >
+              <fieldset>
+                <legend>Форма реєстрації</legend>
+
+                <label for="avatar">Фото профілю:</label>
+                <input
+                  type="file"
+                  id="avatar"
+                  name="avatar"
+                  accept=".jpg,.jpeg,.png,.gif"
+                />
+
+                <label for="firstName">Ім'я:</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  placeholder="Ім'я"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                  autocomplete="given-name"
+                  autofocus
+                />
+
+                <label for="lastName">Прізвище:</label>
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  placeholder="Прізвище"
+                  required
+                  minlength="2"
+                  maxlength="50"
+                  autocomplete="family-name"
+                />
+
+                <label>Стать:</label>
+                <div class="radio-group">
+                  <label
+                    ><input
+                      type="radio"
+                      name="gender"
+                      id="gMale"
+                      value="male"
+                    />
+                    Чоловіча</label
+                  >
+                  <label
+                    ><input
+                      type="radio"
+                      name="gender"
+                      id="gFemale"
+                      value="female"
+                    />
+                    Жіноча</label
+                  >
+                </div>
+
+                <label for="regAge">Вік:</label>
+                <input
+                  type="number"
+                  id="regAge"
+                  name="age"
+                  placeholder="21"
+                  min="14"
+                  max="120"
+                  step="1"
+                  value="21"
+                />
+
+                <label for="birthday">Дата народження:</label>
+                <input
+                  type="date"
+                  id="birthday"
+                  name="birthday"
+                  min="1900-01-01"
+                  max="2010-12-31"
+                />
+
+                <label for="country">Країна проживання:</label>
+                <select id="country" name="country" required>
+                  <option value="">Оберіть країну проживання</option>
+                  <option value="ua" selected>Україна</option>
+                  <option value="us">США</option>
+                  <option value="de">Німеччина</option>
+                  <option value="pl">Польща</option>
+                  <option value="gb">Велика Британія</option>
+                  <optgroup label="Інші країни Європи">
+                    <option value="fr">Франція</option>
+                    <option value="cz">Чехія</option>
+                  </optgroup>
+                </select>
+
+                <label for="phone">Номер телефону:</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+38(0XX)XXX-XX-XX"
+                  pattern="\+38\(0[0-9]{2}\)[0-9]{3}-[0-9]{2}-[0-9]{2}"
+                  title="Формат: +38(0XX)XXX-XX-XX"
+                />
+
+                <label for="social">Соцмережа:</label>
+                <input
+                  type="url"
+                  id="social"
+                  name="social"
+                  placeholder="Посилання на соц.мережу"
+                  autocomplete="url"
+                />
+
+                <label for="regEmail">Електронна пошта:</label>
+                <input
+                  type="email"
+                  id="regEmail"
+                  name="email"
+                  placeholder="Ел. пошта"
+                  required
+                  autocomplete="email"
+                />
+
+                <label for="regPassword">Пароль:</label>
+                <input
+                  type="password"
+                  id="regPassword"
+                  name="password"
+                  placeholder="Пароль"
+                  required
+                  minlength="8"
+                  autocomplete="new-password"
+                />
+
+                <div class="checkbox-group" style="margin-bottom: 14px">
+                  <label>
+                    <input
+                      type="checkbox"
+                      id="terms"
+                      name="terms"
+                      value="accepted"
+                      required
+                    />
+                    Чи згідні Ви з умовами?
+                  </label>
+                </div>
+
+                <input type="hidden" name="csrf_token" value="abc123xyz" />
+                <input type="hidden" name="form_id" value="register_v1" />
+
+                <div class="btn-row">
+                  <button type="submit">Зареєструватись</button>
+                  <button type="reset">Відміна</button>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+          <!-- /реєстрація -->
+
+          <!-- ══ ФОРМА ВХОДУ ══ -->
+          <div class="form-col" id="login-form">
+            <form action="/login" method="POST">
+              <fieldset>
+                <legend>Форма входу:</legend>
+
+                <label for="loginUser">Логін:</label>
+                <input
+                  type="text"
+                  id="loginUser"
+                  name="username"
+                  placeholder="Логін"
+                  required
+                  autocomplete="username"
+                />
+
+                <label for="loginPass">Пароль:</label>
+                <input
+                  type="password"
+                  id="loginPass"
+                  name="password"
+                  placeholder="Пароль"
+                  required
+                  minlength="8"
+                  autocomplete="current-password"
+                />
+
+                <div class="btn-row" style="margin-top: 10px">
+                  <button type="submit">Вхід</button>
+                </div>
+              </fieldset>
+            </form>
+
+            <hr style="margin: 20px 0; border-color: var(--border-color)" />
+            <p
+              style="
+                font-size: 0.78rem;
+                color: var(--text-muted);
+                margin-bottom: 10px;
+              "
+            >
+              Форма входу у модальному вікні:
+            </p>
+            <a
+              href="#login-modal"
+              style="
+                display: inline-block;
+                padding: 9px 18px;
+                background: linear-gradient(
+                  135deg,
+                  var(--accent-color),
+                  #b03050
+                );
+                color: #fff;
+                border-radius: 8px;
+                font-size: 0.78rem;
+                font-weight: bold;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                text-decoration: none;
+              "
+            >
+              Відкрити модальне вікно
+            </a>
+          </div>
+          <!-- /вхід -->
+
+          <!-- ══ ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ ══ -->
+          <div class="form-col" id="feedback-form">
+            <form action="/feedback" method="POST">
+              <fieldset>
+                <legend>Форма зворотного зв'язку:</legend>
+
+                <label for="fbName">Ім'я:</label>
+                <input
+                  type="text"
+                  id="fbName"
+                  name="name"
+                  placeholder="Ім'я"
+                  required
+                  autocomplete="name"
+                />
+
+                <label for="fbEmail">Ел. пошта:</label>
+                <input
+                  type="email"
+                  id="fbEmail"
+                  name="email"
+                  placeholder="Ел. пошта"
+                  required
+                  autocomplete="email"
+                />
+
+                <label for="fbSubject">Тема повідомлення:</label>
+                <select id="fbSubject" name="subject">
+                  <option value="">— Оберіть тему —</option>
+                  <option value="question">Питання</option>
+                  <option value="suggestion">Пропозиція</option>
+                  <option value="bug">Помилка на сайті</option>
+                  <option value="other">Інше</option>
+                </select>
+
+                <label for="fbMessage">Повідомлення:</label>
+                <textarea
+                  id="fbMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Введіть повідомлення..."
+                  required
+                  minlength="10"
+                  maxlength="2000"
+                ></textarea>
+
+                <label for="rating"
+                  >Оцінка: <span id="ratingVal">5</span>/10</label
+                >
+                <input
+                  type="range"
+                  id="rating"
+                  name="rating"
+                  min="1"
+                  max="10"
+                  value="5"
+                  oninput="
+                    document.getElementById('ratingVal').textContent =
+                      this.value
+                  "
+                />
+
+                <label for="favColor">Улюблений колір:</label>
+                <input
+                  type="color"
+                  id="favColor"
+                  name="favColor"
+                  value="#e94560"
+                />
+
+                <label for="searchTopic">Пошук теми:</label>
+                <input
+                  type="search"
+                  id="searchTopic"
+                  name="searchTopic"
+                  placeholder="Знайти тему..."
+                />
+
+                <label for="browser">Браузер:</label>
+                <input
+                  list="browserList"
+                  id="browser"
+                  name="browser"
+                  placeholder="Введіть або оберіть"
+                />
+                <datalist id="browserList">
+                  <option value="Chrome"></option>
+                  <option value="Firefox"></option>
+                  <option value="Safari"></option>
+                  <option value="Edge"></option>
+                  <option value="Opera"></option>
+                </datalist>
+
+                <label>Хобі:</label>
+                <div class="checkbox-group">
+                  <label
+                    ><input type="checkbox" name="hobby" value="science" />
+                    Наука</label
+                  >
+                  <label
+                    ><input type="checkbox" name="hobby" value="tech" />
+                    Технології</label
+                  >
+                  <label
+                    ><input type="checkbox" name="hobby" value="art" />
+                    Мистецтво</label
+                  >
+                  <label
+                    ><input type="checkbox" name="hobby" value="reading" />
+                    Читання</label
+                  >
+                </div>
+
+                <label for="siteUrl">Сайт (лише читання):</label>
+                <input
+                  type="url"
+                  id="siteUrl"
+                  name="siteUrl"
+                  readonly
+                  value="https://tesla-museum.example.com"
+                />
+
+                <label for="disabledField">Поле (вимкнено):</label>
+                <input
+                  type="text"
+                  id="disabledField"
+                  name="disabledField"
+                  disabled
+                  value="Недоступно"
+                />
+
+                <input type="hidden" name="source" value="feedback_page" />
+
+                <div class="btn-row">
+                  <button type="submit">Відправити</button>
+                  <input type="reset" value="Очистити" />
+                </div>
+              </fieldset>
+            </form>
+          </div>
+          <!-- /зворотний зв'язок -->
+        </div>
+        <!-- /forms-row -->
+      </div>
+      <!-- /forms-outer -->
+
+      <!-- ═══════════════════
+       ПОСИЛАННЯ СОЦМЕРЕЖ
+       ═══════════════════ -->
+      <div class="social-section">
+        <span>Посилання на соц.мережі</span>
+        <a
+          href="https://t.me/example"
+          target="_blank"
+          rel="noopener"
+          title="Telegram"
+          >TG</a
+        >
+        <a
+          href="https://instagram.com/example"
+          target="_blank"
+          rel="noopener"
+          title="Instagram"
+          >IG</a
+        >
+        <a
+          href="https://linkedin.com/in/example"
+          target="_blank"
+          rel="noopener"
+          title="LinkedIn"
+          >LI</a
+        >
+        <a
+          href="https://github.com/example"
+          target="_blank"
+          rel="noopener"
+          title="GitHub"
+          >GH</a
+        >
+        <a
+          href="https://twitter.com/example"
+          target="_blank"
+          rel="noopener"
+          title="Twitter"
+          >TW</a
+        >
+      </div>
+    </main>
+
+    <!-- ═══════════════════════════════
+     МОДАЛЬНЕ ВІКНО (position: fixed)
+     ═══════════════════════════════ -->
+    <div
+      class="modal-overlay"
+      id="login-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-box">
+        <a href="#" class="modal-close" aria-label="Закрити вікно">×</a>
+        <h3 id="modalTitle">Вхід до системи</h3>
+
+        <form action="/login" method="POST">
+          <label for="mLoginUser">Логін:</label>
+          <input
+            type="text"
+            id="mLoginUser"
+            name="username"
+            placeholder="Введіть логін"
+            required
+            autocomplete="username"
+          />
+
+          <label for="mLoginPass">Пароль:</label>
+          <input
+            type="password"
+            id="mLoginPass"
+            name="password"
+            placeholder="Введіть пароль"
+            required
+            minlength="8"
+            autocomplete="current-password"
+          />
+
+          <div class="checkbox-group" style="margin-bottom: 14px">
+            <label>
+              <input type="checkbox" name="remember" value="1" /> Запам'ятати
+              мене
+            </label>
+          </div>
+
+          <input type="hidden" name="source" value="modal" />
+
+          <div class="btn-row">
+            <button type="submit">Увійти</button>
+            <a
+              href="#"
+              style="
+                padding: 10px 14px;
+                color: var(--text-muted);
+                font-size: 0.85rem;
+                text-decoration: none;
+              "
+              >Скасувати</a
+            >
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer>
+      <p>
+        <span>Copyright &copy; 2026</span>
+        <span class="footer-sep">|</span>
+        <a href="tel:+380631234567">mob. +38(063) 123-45-67</a>
+        <span class="footer-sep">|</span>
+        <a href="mailto:tesla@example.com">email: tesla@example.com</a>
+        <span class="footer-sep">|</span>
+        <span>skype: nikola.tesla</span>
+      </p>
+    </footer>
+  </body>
+</html>
