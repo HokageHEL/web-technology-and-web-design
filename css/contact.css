@@ -320,6 +320,148 @@
   text-decoration: none;
 }
 
+@media (max-width: 992px) {
+  .top-info {
+    padding: 26px 24px;
+  }
+
+  .forms-tabs {
+    top: 136px;
+    flex-wrap: wrap;
+  }
+
+  .forms-tabs a {
+    flex: 1 1 33.333%;
+    min-height: 100%;
+  }
+
+  .forms-row {
+    flex-wrap: wrap;
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
+    border-right: 1px solid var(--border-color);
+  }
+
+  .form-col {
+    flex: 1 1 50%;
+    min-width: 280px;
+  }
+
+  .form-col:last-child {
+    border-right: none;
+  }
+
+  .social-section {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-info {
+    padding: 22px 18px;
+  }
+
+  .float-left-img,
+  .float-right-img,
+  .no-float-img {
+    float: none;
+    display: block;
+    width: min(220px, 100%);
+    margin: 0 auto 16px;
+  }
+
+  .repeating-wrap {
+    width: 100%;
+    max-width: 240px;
+    margin: 18px auto 0;
+  }
+
+  .forms-tabs {
+    position: static;
+    margin-bottom: 16px;
+  }
+
+  .forms-tabs a {
+    flex: 1 1 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .forms-tabs a:last-child {
+    border-bottom: none;
+  }
+
+  .forms-outer {
+    display: block;
+  }
+
+  .forms-row {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .form-col {
+    min-width: 0;
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    scroll-margin-top: 110px;
+  }
+
+  .form-col:last-child {
+    border-bottom: none;
+  }
+
+  .btn-row {
+    flex-direction: column;
+  }
+
+  .btn-row > * {
+    width: 100%;
+  }
+
+  .social-section {
+    padding: 16px;
+  }
+
+  .btn-scroll-top {
+    right: 18px;
+    bottom: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-info {
+    padding: 18px 14px;
+  }
+
+  .float-left-img,
+  .float-right-img,
+  .no-float-img {
+    width: min(180px, 100%);
+  }
+
+  .repeating-wrap {
+    transform: scale(0.9);
+    transform-origin: top center;
+    height: 100px;
+  }
+
+  .form-col {
+    padding: 18px 14px;
+  }
+
+  .radio-group,
+  .checkbox-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .modal-box {
+    padding: 24px 18px;
+  }
+}
+
 /* ── Модальне вікно (position: fixed) ── */
 .modal-overlay {
   display: none;

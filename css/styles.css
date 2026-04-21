@@ -258,16 +258,14 @@ figcaption {
 
 /* ===== ФОТО СЕКЦІЯ — СІТКА ===== */
 .photo-grid {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  justify-content: space-between;
-  flex-wrap: wrap;
   margin-top: 20px;
 }
 
 .photo-grid figure {
-  flex: 1;
-  min-width: 200px;
+  min-width: 0;
 }
 
 .photo-grid figure img {
@@ -353,6 +351,12 @@ table {
   font-size: 0.95rem;
 }
 
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 caption {
   font-family: var(--font-heading);
   font-size: 1.1rem;
@@ -429,6 +433,151 @@ footer a:hover { color: var(--accent-color); }
 .footer-sep {
   color: var(--border-color);
   margin: 0 8px;
+}
+
+footer p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 12px;
+  flex-wrap: wrap;
+}
+
+img,
+picture,
+svg {
+  max-width: 100%;
+}
+
+section,
+#plot,
+#crew,
+#photos,
+#awards {
+  scroll-margin-top: 130px;
+}
+
+@media (min-width: 1201px) {
+  .section-with-aside {
+    align-items: stretch;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 992px) {
+  header {
+    padding: 18px 24px;
+  }
+
+  header h1 {
+    font-size: 1.9rem;
+    letter-spacing: 4px;
+  }
+
+  main {
+    padding: 32px 18px;
+  }
+
+  section {
+    padding: 30px 24px;
+  }
+
+  .section-with-aside {
+    flex-direction: column;
+  }
+
+  aside {
+    width: 100%;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+
+  table {
+    min-width: 760px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    gap: 6px;
+  }
+
+  nav ul li::before {
+    display: none;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-grid figure img {
+    height: 240px;
+  }
+
+  footer {
+    padding: 18px 20px;
+  }
+
+  .footer-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 16px;
+  }
+
+  header h1 {
+    font-size: 1.55rem;
+    letter-spacing: 2px;
+  }
+
+  main {
+    padding: 24px 12px;
+  }
+
+  section {
+    padding: 22px 16px;
+    margin-bottom: 36px;
+  }
+
+  blockquote {
+    padding: 16px 18px;
+    font-size: 1rem;
+  }
+
+  table {
+    min-width: 640px;
+    font-size: 0.9rem;
+  }
+
+  thead th,
+  tbody td,
+  tfoot td {
+    padding: 10px 12px;
+  }
+
+  .photo-grid figure img {
+    height: 200px;
+  }
 }
 
 /* ===========================
